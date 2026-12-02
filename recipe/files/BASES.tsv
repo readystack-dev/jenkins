@@ -1,4 +1,4 @@
-eclipse-temurin:21-jre-noble@sha256:e6477549486b533e1953672f56f5599f9ba9a6274bab5c834cbb2f4a9d241807	bases/eclipse-temurin_21-jre-noble_e6477549486b.oci
+eclipse-temurin:21-jre-noble@sha256:4a673699672c04b06a19246c9e8e9ddfc2ef1bfc92a9a0848700703029a4f28b	bases/eclipse-temurin_21-jre-noble_4a673699672c.oci
 golang:1.27.3-bookworm@sha256:972b4110ba0f47539a975c31e52c64765e1ff19f2d74469ae4a595c6676e80a5	bases/golang_1.27.3-bookworm_972b4110ba0f.oci
 maven:3.9.8-eclipse-temurin-21@sha256:de18e4e51396ad9266f76669779ed6d6b49fbb0f45ed6f39169d87378d548d7d	bases/maven_3.9.8-eclipse-temurin-21_de18e4e51396.oci
-ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289	bases/ubuntu_24.04_9c7f200c07e3.oci
+ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2	bases/ubuntu_24.04_261d8cb462e9.oci

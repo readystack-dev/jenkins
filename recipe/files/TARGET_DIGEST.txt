@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:dad7fdb37741c5a5e1cfe2819b96acecdeca8e8b95c3e9f9d7f54834baca5cc5
-config_digest=sha256:0341f74e72ed29795acf941271e7ff394f4d1d8d0547f921ddd0771a6e03865a
-tag=readystack/jenkins:2.580.3-CE-ubuntu24.04-r2
+image_manifest_digest=sha256:986b6d950480ea0120aa4aa7c90eec8471cdd765858f9b53be109abd3ae31f1d
+config_digest=sha256:4055ae765fec52530c48021889bb122e132e45d620a21f8b34c86fa71c082220
+tag=readystack/jenkins:2.580.3-CE-ubuntu24.04-r3
 probe_port=8080
 probe_path=/health/
 probe_timeout=180

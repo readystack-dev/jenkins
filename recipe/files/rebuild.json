@@ -1,9 +1,9 @@
 {
   "bases": [
     {
-      "digest": "sha256:8db872730425856454738752cb4e44f6e7bbc8d61f888dbf2c3dbdaede71a505",
-      "layout": "bases/eclipse-temurin_21-jre-noble_e6477549486b.oci",
-      "ref": "eclipse-temurin:21-jre-noble@sha256:e6477549486b533e1953672f56f5599f9ba9a6274bab5c834cbb2f4a9d241807"
+      "digest": "sha256:4f118fe06b935715b14d033eeb156ceaf9cbd5707ef6d0d668aa9c9159f8a5ef",
+      "layout": "bases/eclipse-temurin_21-jre-noble_4a673699672c.oci",
+      "ref": "eclipse-temurin:21-jre-noble@sha256:4a673699672c04b06a19246c9e8e9ddfc2ef1bfc92a9a0848700703029a4f28b"
     },
     {
       "digest": "sha256:fea12ba16096adec0f699ce1c4da2154d320450e56c1f63671f95d2a3551c77b",
@@ -16,9 +16,9 @@
       "ref": "maven:3.9.8-eclipse-temurin-21@sha256:de18e4e51396ad9266f76669779ed6d6b49fbb0f45ed6f39169d87378d548d7d"
     },
     {
-      "digest": "sha256:9a04f13b3f80ef056361e30868593b1cfd2279fe19e4081cb93a90bf56819d6a",
-      "layout": "bases/ubuntu_24.04_9c7f200c07e3.oci",
-      "ref": "ubuntu:24.04@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+      "digest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "layout": "bases/ubuntu_24.04_261d8cb462e9.oci",
+      "ref": "ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2"
     }
   ],
   "engine": {
@@ -31,8 +31,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796071839,
-    "tree_hash": "sha256:86567b6687cf75e21332f563f85e4cea470692edef18e11fb25ad6c3917045b1"
+    "source_date_epoch": 1796201384,
+    "tree_hash": "sha256:d15eab16ae3e7554d2c1459d7772e6267898b922420d861737bd27d157f4d43c"
   },
   "probe": {
     "http_path": "/health/",
@@ -44,8 +44,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:0341f74e72ed29795acf941271e7ff394f4d1d8d0547f921ddd0771a6e03865a",
-    "image_manifest_digest": "sha256:dad7fdb37741c5a5e1cfe2819b96acecdeca8e8b95c3e9f9d7f54834baca5cc5",
-    "name": "docker.io/readystack/jenkins:2.580.3-CE-ubuntu24.04-r2"
+    "config_digest": "sha256:4055ae765fec52530c48021889bb122e132e45d620a21f8b34c86fa71c082220",
+    "image_manifest_digest": "sha256:986b6d950480ea0120aa4aa7c90eec8471cdd765858f9b53be109abd3ae31f1d",
+    "name": "docker.io/readystack/jenkins:2.580.3-CE-ubuntu24.04-r3"
   }
 }
