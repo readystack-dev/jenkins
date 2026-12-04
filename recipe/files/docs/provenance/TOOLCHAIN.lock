@@ -22,9 +22,19 @@
     }
   ],
   "build_method": "source-rebuild-java",
-  "chain_id": 1357,
+  "chain_id": 1475,
   "dep_bumps": [],
-  "expected_residuals": [],
+  "expected_residuals": [
+    {
+      "cve": "CVE-2025-66021",
+      "disposition": "open-no-upstream-release",
+      "notes": "owasp-java-html-sanitizer 20220608.1 (CVE-2025-66021, high, XSS; fixed in 20260101.1) is bundled by the antisamy-markup-formatter plugin 173.v680e3a_b_69ff3, the plugin's newest release (2025-02-24, update centre checked 2026-12-04). The plugin's own pom pins 20220608.1; upstream's bump (jenkinsci/antisamy-markup-formatter-plugin PR #186, opened 2026-12-01) is not merged or released.",
+      "package": "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer",
+      "purl": "pkg:maven/com.googlecode.owasp-java-html-sanitizer/owasp-java-html-sanitizer@20220608.1",
+      "scanner": "Docker Scout (chain 1475 verdict, 0C 1H 0M 0L)",
+      "severity": "high"
+    }
+  ],
   "images": [
     {
       "digest": "sha256:de18e4e51396ad9266f76669779ed6d6b49fbb0f45ed6f39169d87378d548d7d",
@@ -102,9 +112,9 @@
     ],
     "ref": "jenkins-2.580.3",
     "repo": "https://github.com/jenkinsci/jenkins",
-    "source_date_epoch": 1796201384,
+    "source_date_epoch": 1796396745,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.580.3-CE-ubuntu24.04-r3 was cut (2026-12-02T08:49:44Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 134a68096eb2, dated 2026-11-25T16:55:08Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 2.580.3-CE-ubuntu24.04-r4 was cut (2026-12-04T15:05:45Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 134a68096eb2, dated 2026-11-25T16:55:08Z (source.commit_epoch).",
     "source_prep": [
       "mkdir -p /corepack /plugins",
       "mkdir -p /tmp/rs-qp/src/org/kohsuke/stapler/jsr269 /tmp/rs-qp/classes && printf '%s\\n' 'package org.kohsuke.stapler.jsr269;' 'import java.io.OutputStream;' 'import java.nio.charset.StandardCharsets;' 'import java.util.HashSet;' 'import java.util.Map;' 'import java.util.Set;' 'import java.util.TreeMap;' 'import javax.annotation.processing.AbstractProcessor;' 'import javax.annotation.processing.RoundEnvironment;' 'import javax.annotation.processing.SupportedAnnotationTypes;' 'import javax.lang.model.SourceVersion;' 'import javax.lang.model.element.Element;' 'import javax.lang.model.element.ElementKind;' 'import javax.lang.model.element.ExecutableElement;' 'import javax.lang.model.element.TypeElement;' 'import javax.lang.model.element.VariableElement;' 'import javax.tools.Diagnostic;' 'import javax.tools.StandardLocation;' '@SupportedAnnotationTypes(\"org.kohsuke.stapler.QueryParameter\")' 'public class QueryParameterAnnotationProcessor extends AbstractProcessor {' '  private final Set<String> written = new HashSet<>();' '  @Override public SourceVersion getSupportedSourceVersion() { return SourceVersion.latest(); }' '  @Override public boolean process(Set<? extends TypeElement> annotations, RoundEnvironment roundEnv) {' '    TypeElement qp = processingEnv.getElementUtils().getTypeElement(\"org.kohsuke.stapler.QueryParameter\");' '    if (qp == null) return false;' '    Map<String, String> out = new TreeMap<>();' '    for (Element p : roundEnv.getElementsAnnotatedWith(qp)) {' '      if (p.getKind() != ElementKind.PARAMETER) continue;' '      ExecutableElement m = (ExecutableElement) p.getEnclosingElement();' '      TypeElement t = (TypeElement) m.getEnclosingElement();' '      StringBuilder names = new StringBuilder();' '      for (VariableElement v : m.getParameters()) { if (names.length() > 0) names.append(\",\"); names.append(v.getSimpleName()); }' '      out.merge(t.getQualifiedName().toString().replace(\".\", \"/\") + \"/\" + m.getSimpleName() + \".stapler\", names.toString(), (a, b) -> a.compareTo(b) <= 0 ? a : b);' '    }' '    for (Map.Entry<String, String> e : out.entrySet()) {' '      if (!written.add(e.getKey())) continue;' '      try (OutputStream os = processingEnv.getFiler().createResource(StandardLocation.CLASS_OUTPUT, \"\", e.getKey()).openOutputStream()) {' '        os.write(e.getValue().getBytes(StandardCharsets.UTF_8));' '      } catch (Exception x) {' '        processingEnv.getMessager().printMessage(Diagnostic.Kind.ERROR, \"cannot write \" + e.getKey() + \": \" + x);' '      }' '    }' '    return false;' '  }' '}' > /tmp/rs-qp/src/org/kohsuke/stapler/jsr269/QueryParameterAnnotationProcessor.java",

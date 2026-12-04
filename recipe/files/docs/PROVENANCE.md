@@ -1,4 +1,4 @@
-# Provenance — Jenkins (`2.580.3-CE-ubuntu24.04-r3`)
+# Provenance — Jenkins (`2.580.3-CE-ubuntu24.04-r4`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -14,18 +14,18 @@ Every item below is copied from a record in this archive; the record is named in
 - Method: `source-rebuild-java`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
 - Not compiled here, shipped as upstream's prebuilt files: the 63 bundled plugins are upstream's prebuilt releases, unmodified
-- SOURCE_DATE_EPOCH: `1796201384` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796396745` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/jenkins:2.580.3-CE-ubuntu24.04-r3` — index digest `sha256:942821e5690ce192ccab7b2d1832de0eae5321e46d917d29ce89e549c91e0840` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:986b6d950480ea0120aa4aa7c90eec8471cdd765858f9b53be109abd3ae31f1d` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/jenkins:2.580.3-CE-ubuntu24.04-r4` — index digest `sha256:96fe6efe726951db4cb365a44f08d2f91e5e4ad36c28450403feacc80e7d3cf0` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:f36ae7538be2fd9290a3aba9391c354106dc17d78fd829501cc4320b47e71a4b` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/jenkins:2.580.3-CE-ubuntu24.04-r3`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/jenkins:2.580.3-CE-ubuntu24.04-r4`
 
 ## Pinned inputs, and why
 
@@ -33,5 +33,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-jenkins-2.580.3-CE-ubuntu24.04-r3.trail.json`, published beside this archive and signed with the release key (`ReadyStack-jenkins-2.580.3-CE-ubuntu24.04-r3.trail.json.sigstore`), and readable at https://readystack.dev/products/jenkins/trail/2.580.3-CE-ubuntu24.04-r3.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-jenkins-2.580.3-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-jenkins-2.580.3-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/jenkins/trail/2.580.3-CE-ubuntu24.04-r4.
 

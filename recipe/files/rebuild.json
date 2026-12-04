@@ -31,8 +31,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796201384,
-    "tree_hash": "sha256:d15eab16ae3e7554d2c1459d7772e6267898b922420d861737bd27d157f4d43c"
+    "source_date_epoch": 1796396745,
+    "tree_hash": "sha256:6d529f4d9508a043928c7b85ebcdab9085f7ee4c68d282d995ce367a70d22c18"
   },
   "probe": {
     "http_path": "/health/",
@@ -44,8 +44,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:4055ae765fec52530c48021889bb122e132e45d620a21f8b34c86fa71c082220",
-    "image_manifest_digest": "sha256:986b6d950480ea0120aa4aa7c90eec8471cdd765858f9b53be109abd3ae31f1d",
-    "name": "docker.io/readystack/jenkins:2.580.3-CE-ubuntu24.04-r3"
+    "config_digest": "sha256:9ef571a1cd0728429de958e639172b8f76dfc632370d0bfce45021360c084532",
+    "image_manifest_digest": "sha256:f36ae7538be2fd9290a3aba9391c354106dc17d78fd829501cc4320b47e71a4b",
+    "name": "docker.io/readystack/jenkins:2.580.3-CE-ubuntu24.04-r4"
   }
 }
